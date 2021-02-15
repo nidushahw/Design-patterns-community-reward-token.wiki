@@ -44,3 +44,7 @@ Currently, there are no decentralized platforms which is available for organizat
 
 ## Architecture
 ![](https://github.com/nidushahw/Design-patterns-community-reward-token/blob/main/artifacts/CommunityRewardsTokenArchitecture.jpeg?raw=true)
+
+## Further Development
+* Publishing to main network
+* Making the application more secure
