@@ -29,8 +29,8 @@ Currently, there are no decentralized platforms which is available for organizat
 * Educators
 * Students
 ### Optional 
-*Exchange
-*API provider of the exchange
+* Exchange
+* API provider of the exchange
 
 ## Restrictions
 * Each address can have only one account
