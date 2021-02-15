@@ -42,3 +42,5 @@ Currently, there are no decentralized platforms which is available for organizat
 * Each address can have only one account
 * Each question can have only one correct answer
 
+## Architecture
+![](https://github.com/nidushahw/Design-patterns-community-reward-token/blob/main/artifacts/CommunityRewardsTokenArchitecture.jpeg?raw=true)
