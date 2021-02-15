@@ -3,6 +3,12 @@
 ## Description
 A platform that rewards the developers with tokens which can incentivize their effort and motivate them to contribute more.
 
+## Authors
+* Elanie Quiambao
+* Littbarski Adeh
+* Nidusha Hewawilladdara
+* Pradeep Kumar Prakasam
+* Saiju Mathew Stephen
 
 ## Project Plan
 [Project Plan](https://georgebrowncollege.sharepoint.com/sites/BCDV1010-WINTER2021copy-Community/Lists/ProjectPlan/gantt.aspx?IsDlg=1)
